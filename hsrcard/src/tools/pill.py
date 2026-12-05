@@ -139,7 +139,10 @@ async def get_centr_honkai_art(size, file_name):
     foreground_image = file_name.convert("RGBA")
 
     scale = max(size[0] / foreground_image.size[0], size[1] / foreground_image.size[1])
-    foreground_image = foreground_image.resize((int(foreground_image.size[0] * scale), int(foreground_image.size[1] * scale)), resample=Image.LANCZOS)
+    foreground_image = foreground_image.resize(
+        (int(foreground_image.size[0] * scale), int(foreground_image.size[1] * scale)),
+        resample=Image.Resampling.LANCZOS,
+    )
 
     background_size = background_image.size
     foreground_size = foreground_image.size

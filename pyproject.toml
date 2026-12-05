@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "hsrcard"
-version = "1.0.2"
+version = "1.0.3"
 description = "Module for generating Honkai Star Rail character cards"
 authors = ["None"]
 
@@ -12,7 +12,7 @@ homepage = "https://github.com/DEViantUA/StarRailCard"
 keywords = ["honkai", "cards", "generation", "honkaistarraill","raill", "starraill", "builds"] 
 
 [tool.poetry.dependencies]
-Pillow = "^10.0.1"
+Pillow = ">=10.0.1"
 honkairail = "^1.1.0"
 python = "^3.9"
 
