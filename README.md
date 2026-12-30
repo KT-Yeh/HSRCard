@@ -12,7 +12,7 @@ Add-on module for generating Honkai Star Rail character cards in EnkaNetwork sty
 
 ---
 * Python 3.9 
-* Pillow 10.0.1 
+* Pillow 10.0.1+ 
 * cachetools 5.3.1
 * honkairail 1.1.0
 ---
