@@ -72,7 +72,7 @@ async def get_user_image(img, cache = True):
     if type(img) != str:
         img = img
     elif type(img) == str:
-        linkImg = re.search("(?P<url>https?://[^\s]+)", img)
+        linkImg = re.search(r"(?P<url>https?://[^\s]+)", img)
         if linkImg:
             try:
                 img = await get_dowload_img(linkImg.group(),cache = cache)
