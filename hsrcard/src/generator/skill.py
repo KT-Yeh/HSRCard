@@ -232,7 +232,7 @@ class Skill:
         self.holst_main = Image.new("RGBA", (69, 296), (0, 0, 0, 0))
         self.holst_dop = Image.new("RGBA", (300, 293), (0, 0, 0, 0))
         line = _of.line_stats.convert("RGBA")
-        position_dop = tree.get(self.path)
+        position_dop = tree.get(self.path, tree["Rogue"])
         position_main_y = 0
         position_memo_y = 71
 

@@ -86,10 +86,24 @@ class Stats:
         """
         x = 396 - int(self.font.getlength(str(self.value)))
         self.draw_stats_line.text((x, self.position+5), str(self.value), font=self.font, fill=(255, 255, 255, 255))
+        small_values = (self.dop[attribute]["dop"], self.dop[attribute]["main"])
+        small_y = self.position + 49 - max(
+            self.font_dop.getbbox(value)[3] for value in small_values
+        )
         x = 396 - int(self.font_dop.getlength(self.dop[attribute]["dop"]))
-        self.draw_stats_line.text((x, self.position+34), self.dop[attribute]["dop"], font=self.font_dop, fill=(229, 195, 144, 255))
+        self.draw_stats_line.text(
+            (x, small_y),
+            self.dop[attribute]["dop"],
+            font=self.font_dop,
+            fill=(229, 195, 144, 255),
+        )
         x = x - int(self.font_dop.getlength(self.dop[attribute]["main"])) - 5
-        self.draw_stats_line.text((x, self.position+34), self.dop[attribute]["main"], font=self.font_dop, fill=(255, 255, 255, 255))
+        self.draw_stats_line.text(
+            (x, small_y),
+            self.dop[attribute]["main"],
+            font=self.font_dop,
+            fill=(255, 255, 255, 255),
+        )
     
     async def creat_stats(self):
         """
