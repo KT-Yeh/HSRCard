@@ -15,7 +15,6 @@ keywords = ["honkai", "cards", "generation", "honkaistarraill","raill", "starrai
 Pillow = ">=10.0.1"
 honkairail = "^1.1.0"
 aiohttp = "^3.9"
-pydantic = "^1.10"
 python = "^3.9"
 cachetools = "^5.3.1"
 
